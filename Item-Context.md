@@ -1,10 +1,4 @@
-> 🎨 Now includes several color themes !
-
-> [![Themes](https://i.imgur.com/tI3S0US.png)](https://i.imgur.com/tI3S0US.png)
-
-# RZCustomItemTiers
-
-## 🔎 Overview
+# 🔎 Overview
 
 [ODT-ItemInfo](https://forge.sp-tarkov.com/mod/2430/odts-item-info-spt-40) is a great mod and its item information display is very useful. That said, I was never fully satisfied with its color coding implementation, and this mod is my own attempt at doing it better.
 
@@ -41,7 +35,11 @@ The goal is a color system you can actually trust : if something is glowing red,
 
 > 💡 Situational tier colors are intentionally slightly lighter than Default. These rounds are niche enough that new players don't need to pay attention to them, so they must stay visually quiet.
 
-## 📸 Screenshots
+# 📸 Screenshots
+
+> 🎨 Now includes several color themes !
+
+> [![Themes](https://i.imgur.com/tI3S0US.png)](https://i.imgur.com/tI3S0US.png)
 
 > [![1](https://i.imgur.com/LzYeLW2.jpeg)](https://i.imgur.com/LzYeLW2.jpeg)
 
@@ -49,7 +47,7 @@ The goal is a color system you can actually trust : if something is glowing red,
 
 > [![2](https://i.imgur.com/2c9nQGC.jpeg)](https://i.imgur.com/2c9nQGC.jpeg)
 
-## ⚙️ Configuration
+# ⚙️ Configuration
 
 All config files live in `config/`. The system runs 4 passes on every item at server startup, in order of increasing priority.
 
